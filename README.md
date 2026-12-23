@@ -10,3 +10,8 @@ After: Wind speed is in `mp/h` and the observation time is in local Oakdale, LA 
 
 ## Live site
 https://username.github.io/truck-weather/
+## What changes at each breakpoint
+
+- **Phones (< 768px):** Single-column stacked layout for the menu and "Visit us" cards (`flex-column`), centered section headings, and tighter padding (`py-4 px-3`).
+- **md (768px):** Switches "Visit us" to side-by-side columns (`flex-md-row`), left-aligns section headings (`text-md-start`), and increases vertical padding (`py-md-5`) and card spacing (`g-md-4`).
+- **lg (992px):** Increases horizontal padding inside the main container (`px-lg-5`) and expands to the full desktop spacing across the menu grid.
